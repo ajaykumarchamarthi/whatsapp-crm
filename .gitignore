@@ -1,0 +1,67 @@
+# -------------------------------
+# Python cache & compiled files
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -------------------------------
+# Virtual environment (Windows)
+# -------------------------------
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# If folder name is "venv" or ".venv", ignore them too
+venv/
+.venv/
+ENV/
+
+# -------------------------------
+# Environment files
+# -------------------------------
+.env
+.env.local
+.env.development
+.env.production
+
+# -------------------------------
+# Alembic migration cache
+# -------------------------------
+alembic/__pycache__/
+alembic/versions/__pycache__/
+alembic/*.pyc
+
+# -------------------------------
+# Logs
+# -------------------------------
+*.log
+
+# -------------------------------
+# Editor / system files
+# -------------------------------
+.vscode/
+.idea/
+.DS_Store
+
+# -------------------------------
+# Build / distribution
+# -------------------------------
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# -------------------------------
+# Test / coverage
+# -------------------------------
+pytest_cache/
+.coverage
+htmlcov/
+
+# -------------------------------
+# Temporary files
+# -------------------------------
+*.tmp
+*.temp
